@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MRSPTU Registration Portal</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="bg"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="MRSPTU Logo" />
+        <span
+          ><strong
+            >Maharaja Ranjit Singh Punjab Technical University</strong
+          ></span
+        >
+      </div>
+      <ul class="nav-links">
+        <li><a href="https://mrsptu.ac.in/">Home</a></li>
+        <li><a href="#registration">Registration</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container" id="registration">
+      <!-- Left Panel -->
+      <section class="left-panel">
+        <img src="logo.png" alt="MRSPTU Logo" />
+        <h1>Welcome to the <span>MRSPTU</span> Registration Portal</h1>
+        <p>Please fill in your details below to complete your registration.</p>
+      </section>
+
+      <!-- Right Panel -->
+      <section class="right-panel">
+        <div class="form-card">
+          <h2>Student Registration</h2>
+          <form>
+            <!-- Profile Upload -->
+            <div class="form-group profile-upload">
+              <label for="profile">Profile Picture</label>
+              <div class="profile-circle" id="profilePreview">
+                <span class="plus-icon">+</span>
+                <img id="profileImage" src="" alt="Profile Preview" />
+              </div>
+              <input
+                type="file"
+                id="profile"
+                name="profile"
+                accept="image/*"
+                hidden
+              />
+            </div>
+
+            <!-- Personal Info -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rollno">Roll Number</label>
+              <input
+                type="text"
+                id="rollno"
+                name="rollno"
+                placeholder="Enter your roll number"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                required
+              />
+            </div>
+
+            <!-- Parents Info -->
+            <div class="form-group">
+              <label for="fathername">Father's Name</label>
+              <input
+                type="text"
+                id="fathername"
+                name="fathername"
+                placeholder="Enter father's name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="mothername">Mother's Name</label>
+              <input
+                type="text"
+                id="mothername"
+                name="mothername"
+                placeholder="Enter mother's name"
+                required
+              />
+            </div>
+
+            <!-- DOB + Gender -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required />
+              </div>
+
+              <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                  <option value="" disabled selected>Select Gender</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="form-group">
+              <label for="address">Address</label>
+              <textarea
+                id="address"
+                name="address"
+                rows="3"
+                placeholder="Enter your address"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Branch + Semester -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="branch">Branch</label>
+                <select id="branch" name="branch" required>
+                  <option value="" disabled selected>Select Branch</option>
+                  <option value="cse">Computer Science</option>
+                  <option value="ece">Electronics</option>
+                  <option value="me">Mechanical</option>
+                  <option value="ce">Civil</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="sem">Semester</label>
+                <select id="sem" name="sem" required>
+                  <option value="" disabled selected>Select Semester</option>
+                  <option value="1">Semester 1</option>
+                  <option value="2">Semester 2</option>
+                  <option value="3">Semester 3</option>
+                  <option value="4">Semester 4</option>
+                  <option value="5">Semester 5</option>
+                  <option value="6">Semester 6</option>
+                  <option value="7">Semester 7</option>
+                  <option value="8">Semester 8</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Subjects -->
+            <div class="form-group">
+              <label>Choose Subjects</label>
+              <div class="subject-list">
+                <label
+                  ><input type="checkbox" name="subjects" value="maths" />
+                  Engineering Mathematics</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="physics" />
+                  Engineering Physics</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="chemistry" />
+                  Engineering Chemistry</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="mechanics" />
+                  Engineering Mechanics</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="electrical" />
+                  Basic Electrical Engineering</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="electronics" />
+                  Basic Electronics Engineering</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="programming" />
+                  Programming for Problem Solving (C/C++)</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="workshop" />
+                  Engineering Workshop / Manufacturing Practices</label
+                >
+                <label
+                  ><input
+                    type="checkbox"
+                    name="subjects"
+                    value="communication"
+                  />
+                  Communication Skills / Professional English</label
+                >
+                <label
+                  ><input type="checkbox" name="subjects" value="environment" />
+                  Environmental Studies</label
+                >
+              </div>
+            </div>
+
+            <!-- Signature Upload -->
+            <div class="form-group signature-upload">
+              <label for="signature">Upload Signature</label>
+              <div
+                class="signature-box"
+                onclick="document.getElementById('signature').click();"
+              >
+                <span class="plus-icon">+</span>
+                <img id="signaturePreview" alt="Signature Preview" />
+              </div>
+              <input
+                type="file"
+                id="signature"
+                accept="image/*"
+                style="display: none"
+              />
+            </div>
+            <!-- Submit -->
+            <div class="form-actions">
+              <button type="submit" class="btn">Register</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
